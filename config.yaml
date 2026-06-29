@@ -1,0 +1,14 @@
+models:
+  llama2_7b: meta-llama/Llama-2-7b-chat-hf
+  llama2_13b: meta-llama/Llama-2-13b-chat-hf
+  mistral_7b_v01: mistralai/Mistral-7B-Instruct-v0.1
+  mistral_7b_v02: mistralai/Mistral-7B-Instruct-v0.2
+  llama3_8b: meta-llama/Meta-Llama-3-8B-Instruct
+  qwen3_8b: Qwen/Qwen3-8B
+  qwen35_9b: Qwen/Qwen3.5-9B
+
+data:
+  ragtruth: data/ragtruth
+  hallurag: data/hallurag
+
+output: results

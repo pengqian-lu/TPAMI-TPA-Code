@@ -1,0 +1,9 @@
+torch>=2.0
+transformers==4.56.1
+spacy>=3.5
+xgboost>=1.7
+optuna>=3.0
+scikit-learn>=1.2
+numpy>=1.24
+tqdm
+pyyaml
