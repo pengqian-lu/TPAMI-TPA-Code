@@ -1,6 +1,6 @@
 # TPA: Token Probability Attribution for LLM Hallucination Detection
 
-Release code for the TPAMI paper: *Detecting LLM Hallucinations via Token Probability Attribution*.
+Code for the TPAMI submission: *Recognizing RAG Hallucination Patterns through Token Probability Attribution*.
 
 ## Overview
 
